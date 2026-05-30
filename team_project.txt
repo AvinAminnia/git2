@@ -3,5 +3,5 @@ version 1.0
 Feature A implemented
 Feature B implemented
 Rebase feature added
-im writing a new line for code review
-just added a new branch
+I'm writing a new line for code review
+just added a new branch named codereview
